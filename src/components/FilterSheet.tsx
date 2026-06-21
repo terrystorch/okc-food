@@ -64,17 +64,19 @@ export function FilterSheet({ filters, onChange }: Props) {
 
   return (
     <Sheet open={open} onOpenChange={(v) => { setOpen(v); if (v) setDraft(filters); }}>
-      <SheetTrigger asChild>
-        <Button variant="outline" size="sm" className="relative gap-2">
-          <SlidersHorizontal className="w-4 h-4" />
-          Filters
-          {activeCount > 0 && (
-            <Badge className="ml-1 h-5 w-5 p-0 flex items-center justify-center text-xs rounded-full">
-              {activeCount}
-            </Badge>
-          )}
-        </Button>
-      </SheetTrigger>
+      <SheetTrigger
+        render={
+          <Button variant="outline" size="sm" className="relative gap-2">
+            <SlidersHorizontal className="w-4 h-4" />
+            Filters
+            {activeCount > 0 && (
+              <Badge className="ml-1 h-5 w-5 p-0 flex items-center justify-center text-xs rounded-full">
+                {activeCount}
+              </Badge>
+            )}
+          </Button>
+        }
+      />
       <SheetContent side="bottom" className="max-h-[85vh] overflow-y-auto rounded-t-2xl">
         <SheetHeader>
           <SheetTitle>Filter Restaurants</SheetTitle>
