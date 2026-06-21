@@ -193,10 +193,10 @@ export const curatedRestaurants: Restaurant[] = [
     name: "The Lounge",
     cuisine: ["american"],
     price: "$$",
-    neighborhood: "midtown",
+    neighborhood: "edmond",
     vibes: ["casual", "date-night"],
     patio: false,
-    address: "",
+    address: "2nd St, Edmond, OK 73003",
     curated: true,
   },
 ];
