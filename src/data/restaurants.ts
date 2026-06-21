@@ -166,6 +166,17 @@ export const curatedRestaurants: Restaurant[] = [
     address: "6418 N May Ave, Oklahoma City, OK 73116",
     curated: true,
   },
+  {
+    id: "the-lounge",
+    name: "The Lounge",
+    cuisine: ["american"],
+    price: "$$",
+    neighborhood: "midtown",
+    vibes: ["casual", "date-night"],
+    patio: false,
+    address: "",
+    curated: true,
+  },
 ];
 
 export const CUISINES: { value: Cuisine; label: string }[] = [
