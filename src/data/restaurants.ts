@@ -167,6 +167,17 @@ export const curatedRestaurants: Restaurant[] = [
     curated: true,
   },
   {
+    id: "meddys",
+    name: "Meddys",
+    cuisine: ["mediterranean"],
+    price: "$",
+    neighborhood: "northwest",
+    vibes: ["casual", "quick-lunch"],
+    patio: false,
+    address: "5839 NW Expressway, Oklahoma City, OK 73132",
+    curated: true,
+  },
+  {
     id: "bedlam-bbq",
     name: "Bedlam BBQ",
     cuisine: ["bbq"],
