@@ -1,6 +1,6 @@
 export type Vibe = "date-night" | "casual" | "quick-lunch" | "celebratory" | "brunch";
 export type Cuisine = "mexican" | "italian" | "japanese" | "american" | "indian" | "mediterranean" | "thai" | "bbq" | "seafood" | "pizza" | "burgers" | "steakhouse";
-export type Neighborhood = "midtown" | "downtown" | "bricktown" | "northwest" | "edmond" | "yukon" | "moore" | "norman";
+export type Neighborhood = "midtown" | "downtown" | "bricktown" | "northwest" | "northeast" | "southside" | "edmond" | "yukon" | "moore" | "norman";
 export type PriceRange = "$" | "$$" | "$$$" | "$$$$";
 
 export interface Restaurant {
@@ -132,6 +132,40 @@ export const curatedRestaurants: Restaurant[] = [
     curated: true,
     notes: "OKC institution. Get the ribs.",
   },
+  {
+    id: "la-azteca",
+    name: "La Azteca",
+    cuisine: ["mexican"],
+    price: "$",
+    neighborhood: "southside",
+    vibes: ["casual", "quick-lunch"],
+    patio: false,
+    address: "2804 SW 29th St, Oklahoma City, OK 73119",
+    curated: true,
+    notes: "OKC Mexican institution. Cash only.",
+  },
+  {
+    id: "hamilton-superette",
+    name: "Hamilton Superette",
+    cuisine: ["american", "burgers"],
+    price: "$$",
+    neighborhood: "midtown",
+    vibes: ["casual", "date-night"],
+    patio: true,
+    address: "1204 N Klein Ave, Oklahoma City, OK 73106",
+    curated: true,
+  },
+  {
+    id: "taco-nation",
+    name: "Taco Nation",
+    cuisine: ["mexican"],
+    price: "$",
+    neighborhood: "northwest",
+    vibes: ["casual", "quick-lunch"],
+    patio: false,
+    address: "6418 N May Ave, Oklahoma City, OK 73116",
+    curated: true,
+  },
 ];
 
 export const CUISINES: { value: Cuisine; label: string }[] = [
@@ -162,6 +196,8 @@ export const NEIGHBORHOODS: { value: Neighborhood; label: string }[] = [
   { value: "downtown", label: "Downtown" },
   { value: "bricktown", label: "Bricktown" },
   { value: "northwest", label: "Northwest OKC" },
+  { value: "northeast", label: "Northeast OKC" },
+  { value: "southside", label: "Southside" },
   { value: "edmond", label: "Edmond" },
   { value: "yukon", label: "Yukon" },
   { value: "moore", label: "Moore" },
