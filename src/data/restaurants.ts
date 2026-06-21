@@ -149,10 +149,10 @@ export const curatedRestaurants: Restaurant[] = [
     name: "Hamilton Superette",
     cuisine: ["american", "burgers"],
     price: "$$",
-    neighborhood: "midtown",
+    neighborhood: "northwest",
     vibes: ["casual", "date-night"],
     patio: true,
-    address: "1204 N Klein Ave, Oklahoma City, OK 73106",
+    address: "1220 NW 122nd St, Oklahoma City, OK 73114",
     curated: true,
   },
   {
