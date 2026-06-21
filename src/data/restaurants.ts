@@ -1,6 +1,6 @@
 export type Vibe = "date-night" | "casual" | "quick-lunch" | "celebratory" | "brunch";
 export type Cuisine = "mexican" | "italian" | "japanese" | "american" | "indian" | "mediterranean" | "thai" | "bbq" | "seafood" | "pizza" | "burgers" | "steakhouse";
-export type Neighborhood = "midtown" | "downtown" | "bricktown" | "northwest" | "northeast" | "southside" | "midwest-city" | "edmond" | "yukon" | "moore" | "norman";
+export type Neighborhood = "midtown" | "downtown" | "bricktown" | "northwest" | "northeast" | "southside" | "capitol-district" | "midwest-city" | "edmond" | "yukon" | "moore" | "norman";
 export type PriceRange = "$" | "$$" | "$$$" | "$$$$";
 
 export interface Restaurant {
@@ -182,10 +182,10 @@ export const curatedRestaurants: Restaurant[] = [
     name: "Bedlam BBQ",
     cuisine: ["bbq"],
     price: "$$",
-    neighborhood: "midwest-city",
+    neighborhood: "capitol-district",
     vibes: ["casual", "quick-lunch"],
     patio: false,
-    address: "6724 SE 15th St, Midwest City, OK 73110",
+    address: "1226 NE 23rd St, Oklahoma City, OK 73111",
     curated: true,
   },
   {
@@ -231,6 +231,7 @@ export const NEIGHBORHOODS: { value: Neighborhood; label: string }[] = [
   { value: "northwest", label: "Northwest OKC" },
   { value: "northeast", label: "Northeast OKC" },
   { value: "southside", label: "Southside" },
+  { value: "capitol-district", label: "Capitol District" },
   { value: "midwest-city", label: "Midwest City" },
   { value: "edmond", label: "Edmond" },
   { value: "yukon", label: "Yukon" },
